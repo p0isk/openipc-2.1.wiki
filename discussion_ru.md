@@ -22,8 +22,9 @@ ID=buildroot
 VERSION_ID=2020.02.12
 PRETTY_NAME="Buildroot 2020.02.12"
 OPENIPC_VERSION=2.1.12.09
+RELEASE=fpv
 SOC=hi3516ev200
-BUILD_TIME=Thu Dec  9 07:07:19 2021
+BUILD_TIME="Thu Dec  9 07:07:19 2021"
 ```
 * В /etc/os-release добавить ту же информацию, что и в ядро.
 * Хотя можно использовать /etc/hostname
